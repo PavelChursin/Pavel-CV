@@ -39,10 +39,10 @@ a{color:var(--cognac)}
   background:radial-gradient(50% 50% at 50% 40%, rgba(198,138,63,.28), transparent 70%)}
 
 /* shoulder characters */
-.imp,.seraph{position:absolute;width:118px;z-index:3;transform-origin:bottom center;
+.imp,.seraph{position:absolute;width:116px;z-index:3;transform-origin:bottom center;
   animation:bob 4.2s ease-in-out infinite}
-.seraph{left:-10%;top:22%;animation-delay:.6s}
-.imp{right:-10%;top:21%}
+.seraph{left:-8%;top:15%;animation-delay:.6s}
+.imp{right:-8%;top:14%}
 @keyframes bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-7px) rotate(-2deg)}}
 .imp svg,.seraph svg{width:100%;height:auto;display:block;filter:drop-shadow(0 6px 14px rgba(0,0,0,.5))}
 
@@ -50,9 +50,9 @@ a{color:var(--cognac)}
   opacity:0;transform:translateY(8px) scale(.95);transition:opacity .6s ease,transform .6s ease;z-index:4;line-height:1.4}
 .bubble.show{opacity:1;transform:none}
 .bubble::after{content:'';position:absolute;bottom:-8px;width:16px;height:16px;transform:rotate(45deg);border-radius:3px}
-.bubble-angel{left:-4%;top:9%;background:var(--halo);color:#3A2E10;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.bubble-angel{left:0;bottom:100%;margin-bottom:10px;background:var(--halo);color:#3A2E10;box-shadow:0 8px 24px rgba(0,0,0,.45)}
 .bubble-angel::after{left:34px;background:var(--halo)}
-.bubble-devil{right:-4%;top:6%;background:var(--wine);color:var(--cream);box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.bubble-devil{right:0;bottom:100%;margin-bottom:24px;background:var(--wine);color:var(--cream);box-shadow:0 8px 24px rgba(0,0,0,.45)}
 .bubble-devil::after{right:34px;background:var(--wine)}
 .bubble b{font-family:var(--mono);font-weight:700}
 
@@ -181,11 +181,11 @@ h1{font-family:var(--disp);font-weight:800;font-size:clamp(1.7rem,5.5vw,3.4rem);
 .fineprint{margin-top:2.6rem;font-size:.74rem;color:#6E6555}
 
 @media (max-width:680px){
-  .seraph{left:-6%;width:86px}
-  .imp{right:-6%;width:86px}
+  .seraph{left:-1%;top:15%;width:80px}
+  .imp{right:-1%;top:14%;width:80px}
   .bubble{max-width:160px;font-size:.72rem}
-  .bubble-angel{left:0;top:4%}
-  .bubble-devil{right:0;top:1%}
+  .bubble-angel{left:0;bottom:100%;margin-bottom:8px}
+  .bubble-devil{right:0;bottom:100%;margin-bottom:20px}
   .tl-rail{left:12px}
   .from-left,.from-right{margin:0 0 3.4rem 0}
 }
